@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Berserk8</AssemblyName>
+    <RootNamespace>Berserk8</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Raylib-cs" Version="6.*" />
+    <ProjectReference Include="coopfw/CoopFramework.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="coopfw/**" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="assets/**"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+    <None Update="overlay-berserk.css"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+  </ItemGroup>
+</Project>

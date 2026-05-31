@@ -1,0 +1,8 @@
+.controller-indicator {
+  position: 10, 10;
+  size: 80, 32;
+  color: 39FF14;
+  background-color: 001100;
+  font-size: 18;
+  show: true;
+}

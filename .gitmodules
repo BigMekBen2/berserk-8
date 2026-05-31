@@ -1,0 +1,3 @@
+[submodule "coopfw"]
+	path = coopfw
+	url = https://github.com/BigMekBen2/coop-8.git
